@@ -8,6 +8,7 @@
   :root { --ink:#191919; --ink2:#666; --line:#e6e6e6; --bg:#f7f7f5; --card:#fff; --accent:#257de0; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  .banner { display:block; width:100%; height:clamp(170px,30vw,440px); object-fit:cover; object-position:70% 45%; }
   header { background:var(--card); border-bottom:1px solid var(--line); padding:28px 24px 20px; }
   header h1 { margin:0 0 4px; font-size:1.6rem; }
   header p { margin:0; color:var(--ink2); }
@@ -32,12 +33,13 @@
   th:first-child, td:first-child { text-align:left; }
   th { color:var(--ink2); font-weight:600; }
   details summary { cursor:pointer; color:var(--accent); margin:6px 0; }
-  .dl a { color:var(--accent); margin-right:14px; }
+  .dl a { color:var(--accent); margin-right:14px; display:inline-block; }
   .nota { color:var(--ink2); font-size:.9rem; margin:0 0 14px; }
   footer { text-align:center; color:var(--ink2); font-size:.8rem; padding:20px; }
 </style>
 </head>
 <body>
+<img class="banner" src="img/banner_planta.jpg" alt="Vista superior de la planta demostrativa: reactores, tanques y equipo de molienda" width="1285" height="500">
 <header>
   <img class="logo" src="img/logo_microignea.webp" alt="Microignea – Energía infinita" width="274" height="120">
   <h1>Sitio Demostrativo ACPU–MAG · Datos de operación</h1>
@@ -72,6 +74,6 @@
 <p class="dl"><a href="datos/temperaturas.csv">temperaturas.csv</a><a href="datos/ph.csv">ph.csv</a><a href="datos/gas_por_reactor.csv">gas_por_reactor.csv</a><a href="datos/molienda_diaria.csv">molienda_diaria.csv</a><a href="datos/desfibrado.csv">desfibrado.csv</a><a href="datos/normalidad_rendimiento.csv">normalidad_rendimiento.csv</a></p>
 </section>
 </main>
-<footer>© Microignea SRL. · Generado con R + ggplot2 · 30-12-2026 19:16</footer>
+<footer>© Microignea SRL. · Generado con R + ggplot2 · 30-12-2026 19:26</footer>
 </body>
 </html>
